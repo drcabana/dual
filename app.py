@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # queries are all column names in the draft data
 queries = ['college', 'pfr_player_name', 'position', 'team', 'side']
-data_years = ['2020', '2021', '2022','2023', '2024']
+data_years = [str(y) for y in range(2000, 2025) ]
 
 def rank(df, category):
     borda = df[['votes', category]]
@@ -24,6 +24,9 @@ def rank(df, category):
 @app.route('/', methods=['GET', 'POST'])
 def run_query():
     result = ''
+    year = None
+    query = None
+    message = None
     if request.method == 'POST':
         query = request.form.get('query')
         year = request.form.get('year')
@@ -36,8 +39,11 @@ def run_query():
                 result = 'No query selected'
             if year not in data_years:
                 result = 'No year selected'
-
-    return render_template('index.html', result=result)
+    if query != None or year != None:
+        message = f'Query: {query}, Year: {year}'
+    else:
+        message = ''
+    return render_template('index.html', result=result, year=year, query=query, message=message)
 
 if __name__ == '__main__':
     app.run(debug=True)

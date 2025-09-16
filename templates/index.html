@@ -1,13 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Query Selector</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DraftRank</title>
 </head>
 <body>
-    <h1>Select Query and Year</h1>
+    <h3>Borda ranking demo using NFL draft data</h3>
+    <p>Enter a year from 2000 to 2024.  
+    Select a query and hit <em><strong>Run Query</em></strong>.</p>
     <form method="POST" action="{{ url_for('run_query') }}">
+        <label for="year">Specify Year:</label>
+        <input type="number" id="year" name="year" 
+               min="2000" max="2024" 
+               placeholder="year"
+               value="{{year}}"
+               required>
+        <br><br>
         <label for="query">Select Query:</label>
-        <select name="query" id="query">
+        <select name="query" id="query" value="{{query}}">
             <option value=""></option>
             <option value="college">Top 20 Colleges</option>
             <option value="pfr_player_name">Top 20 Players</option>
@@ -16,19 +27,42 @@
             <option value="side">Offense/Defense/Special</option>
         </select>
         <br><br>
-        <label for="year">Select Year:</label>
-        <select name="year" id="year">
-            <option value=""></option>
-            <option value="2024">2024</option>
-            <option value="2023">2023</option>
-            <option value="2022">2022</option>
-            <option value="2021">2021</option>
-            <option value="2020">2020</option>
-        </select>
-        <br><br>
         <button type="submit">Run Query</button>
     </form>
-
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
     <pre>{{ result }}</pre>
+
+    <style>
+        body {
+        margin: 0;        
+        text-align: center;
+        padding: 50px;
+        min-height: 100vh;
+        position: relative;
+        color: #02154f;
+        font-family: "Nunito Sans", sans-serif;
+        font-size: 16px;
+        background: linear-gradient(150deg,
+            #a4d9f5 15%,
+            #bcefdc 70%,
+            #68a6ff 94%);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+        font-family: "Almarai", sans-serif;
+        }
+
+        h1 {
+        font-size: 2.5rem;
+        }
+
+    </style>
     
 </html>            
