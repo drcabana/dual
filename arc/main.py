@@ -1,6 +1,6 @@
 def main():
-    print("Hello from dual!")
+	print('Hello from dual!')
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+	main()
