@@ -11,7 +11,9 @@
     Select a query and hit <em><strong>Run Query</em></strong>.</p>
 
     <form method="POST" action="{{ url_for('run_query') }}">
-        <label for="year">Specify Year:</label>
+       
+    <div class="form-group"></div>
+        <label for="year">Year:</label>
         <!--Dynamically inject the year to enable reuse of the user's
         previous year selection at screen re-render time. -->
         <input type="number" id="year" name="year" 
@@ -19,8 +21,10 @@
                placeholder="year"
                value="{{year}}"
                required>
-        <br><br>
-        <label for="query">Select Query:</label>
+    </div>
+
+    <div class="form-group"></div>
+        <label for="query">Query:</label>
         <!--Dynamically generate the dropdown menu options to enable reuse of 
             the user's previous menu selection at screen re-render time. -->
         <select name="query" id="query">
@@ -31,8 +35,11 @@
                 </option>
             {% endfor %}
         </select>
-        <br><br>
+    </div>
+
+    <div class="form-group"></div>
         <button type="submit">Run Query</button>
+    </div>
     </form>
     {% if message %}
         <p>{{ message }}</p>
@@ -41,18 +48,30 @@
 
     <style>
         body {
-        margin: 0;        
-        text-align: center;
-        padding: 50px;
-        min-height: 100vh;
-        position: relative;
-        color: #02154f;
-        font-size: 16px;
-        background: linear-gradient(150deg,
-            #a4d9f5 15%,
-            #bcefdc 70%,
-            #68a6ff 94%);
+            margin: 0;        
+            text-align: center;
+            padding: 50px;
+            min-height: 100vh;
+            position: relative;
+            color: #02154f;
+            font-size: 16px;
+            background: linear-gradient(150deg,
+                #a4d9f5 15%,
+                #bcefdc 70%,
+                #68a6ff 94%);
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            max-width: 500px;
+            margin: 50px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .form-group {
+            margin-bottom: 15px;
         }
     </style>
+
     
 </html>            
