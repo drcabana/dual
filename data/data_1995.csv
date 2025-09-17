@@ -1,0 +1,250 @@
+pick,team,pfr_player_name,position,college,side,votes
+1,CIN,Ki-Jana Carter,RB,Penn St.,O,249
+2,JAX,Tony Boselli,T,USC,O,248
+3,HOU,Steve McNair,QB,Alcorn St.,O,247
+4,WAS,Michael Westbrook,WR,Colorado,O,246
+5,CAR,Kerry Collins,QB,Penn St.,O,245
+6,STL,Kevin Carter,DE,Florida,D,244
+7,PHI,Mike Mamula,DE,Boston Col.,D,243
+8,SEA,Joey Galloway,WR,Ohio St.,O,242
+9,NYJ,Kyle Brady,TE,Penn St.,O,241
+10,SFO,J.J. Stokes,WR,UCLA,O,240
+11,MIN,Derrick Alexander,DE,Florida St.,D,239
+12,TAM,Warren Sapp,DT,Miami (FL),D,238
+13,NOR,Mark Fields,LB,Washington St.,D,237
+14,BUF,Ruben Brown,G,Pittsburgh,O,236
+15,IND,Ellis Johnson,DT,Florida,D,235
+16,NYJ,Hugh Douglas,DE,Central State (OH),D,234
+17,NYG,Tyrone Wheatley,RB,Michigan,O,233
+18,OAK,Napoleon Kaufman,RB,Washington,O,232
+19,JAX,James Stewart,RB,Tennessee,O,231
+20,DET,Luther Elliss,DT,Utah,D,230
+21,CHI,Rashaan Salaam,RB,Colorado,O,229
+22,CAR,Tyrone Poole,DB,Fort Valley St.,D,228
+23,NWE,Ty Law,DB,Michigan,D,227
+24,MIN,Korey Stringer,T,Ohio St.,O,226
+25,MIA,Billy Milner,T,Houston,O,225
+26,ATL,Devin Bush Sr.,DB,Florida St.,D,224
+27,PIT,Mark Bruener,TE,Washington,O,223
+28,TAM,Derrick Brooks,LB,Florida St.,D,222
+29,CAR,Blake Brockermeyer,T,Texas,O,221
+30,CLE,Craig Powell,LB,Ohio St.,D,220
+31,KAN,Trezelle Jenkins,T,Michigan,O,219
+32,GNB,Craig Newsome,DB,Arizona St.,D,218
+33,NYJ,Matt O'Dwyer,G,Northwestern,O,217
+34,SDG,Terrance Shaw,DB,S.F. Austin,D,216
+35,HOU,Anthony Cook,DE,South Carolina St.,D,215
+36,CAR,Shawn King,DE,La-Monroe,D,214
+37,WAS,Cory Raymer,C,Wisconsin,O,213
+38,STL,Zach Wiegert,G,Nebraska,O,212
+39,SEA,Christian Fauria,TE,Colorado,O,211
+40,JAX,Brian DeMarco,G,Michigan St.,O,210
+41,ATL,Ron Davis,DB,Tennessee,D,209
+42,MIN,Orlando Thomas,DB,Louisiana,D,208
+43,TAM,Melvin Johnson,DB,Kentucky,D,207
+44,NOR,Ray Zellars,RB,Notre Dame,O,206
+45,BUF,Todd Collins,QB,Michigan,O,205
+46,DAL,Sherman Williams,RB,Alabama,O,204
+47,ARI,Frank Sanders,WR,Auburn,O,203
+48,IND,Ken Dilger,TE,Illinois,O,202
+49,OAK,Barret Robbins,C,TCU,O,201
+50,PHI,Bobby Taylor,DB,Notre Dame,D,200
+51,SDG,Terrell Fletcher,RB,Wisconsin,O,199
+52,CHI,Pat Riley,DE,Miami (FL),D,198
+53,MIA,Andrew Greene,G,Indiana,O,197
+54,NYG,Scott Gragg,T,Montana,O,196
+55,MIN,Corey Fuller,DB,Florida St.,D,195
+56,CHI,Todd Sauerbrun,P,West Virginia,S,194
+57,NWE,Ted Johnson,LB,Colorado,D,193
+58,PHI,Barrett Brooks,T,Kansas St.,O,192
+59,DAL,Kendell Watkins,TE,Mississippi St.,O,191
+60,PIT,Kordell Stewart,QB,Colorado,O,190
+61,SDG,Jimmy Oliver,WR,TCU,O,189
+62,STL,Jesse James,C,Mississippi St.,O,188
+63,DAL,Shane Hannah,G,Michigan St.,O,187
+64,JAX,Bryan Schwartz,LB,Augustana (SD),D,186
+65,GNB,Darius Holland,DT,Colorado,D,185
+66,GNB,William Henderson,FB,North Carolina,O,184
+67,HOU,Chris Sanders,WR,Ohio St.,O,183
+68,WAS,Darryl Pounds,DB,Nicholls St.,D,182
+69,CIN,Melvin Tuten,T,Syracuse,O,181
+70,DET,David Sloan,TE,New Mexico,O,180
+71,JAX,Chris Hudson,DB,Colorado,D,179
+72,PHI,Greg Jefferson,DE,Central Florida,D,178
+73,GNB,Brian Williams,LB,USC,D,177
+74,NWE,Curtis Martin,RB,Pittsburgh,O,176
+75,NOR,Mike Verstegen,G,Wisconsin,O,175
+76,BUF,Marlon Kerner,DB,Ohio St.,D,174
+77,ATL,Lorenzo Styles,LB,Ohio St.,D,173
+78,PHI,Chris Jones,WR,Miami (FL),O,172
+79,IND,Zack Crockett,FB,Florida St.,O,171
+80,ARI,Stoney Case,QB,New Mexico,O,170
+81,KAN,Tamarick Vanover,WR,Florida St.,O,169
+82,STL,Steve McLaughlin,K,Arizona,S,168
+83,CHI,Sean Harris,LB,Arizona,D,167
+84,CLE,Eric Zeier,QB,Georgia,O,166
+85,NYG,Rodney Young,DB,LSU,D,165
+86,OAK,Joe Aska,RB,Central Oklahoma,O,164
+87,CHI,Evan Pilgrim,G,BYU,O,163
+88,NWE,Jimmy Hitchcock,DB,North Carolina,D,162
+89,HOU,Rodney Thomas,RB,Texas A&M,O,161
+90,GNB,Antonio Freeman,WR,Virginia Tech,O,160
+91,PIT,Brenden Stai,G,Nebraska,O,159
+92,DAL,Charlie Williams,DB,Bowling Green,D,158
+93,SDG,Don Sasa,DT,Washington St.,D,157
+94,CLE,Mike Frederick,DE,Virginia,D,156
+95,HOU,Torey Hunter,DB,Washington St.,D,155
+96,BUF,Damien Covington,LB,North Carolina St.,D,154
+97,KAN,Troy Dumas,LB,Nebraska,D,153
+98,SDG,Preston Harrison,LB,Ohio St.,D,152
+99,JAX,Rob Johnson,QB,USC,O,151
+100,SDG,Chris Cowart,LB,Florida St.,D,150
+101,HOU,Michael Roan,TE,Wisconsin,O,149
+102,CIN,Sam Shade,DB,Alabama,D,148
+103,WAS,Larry Jones,RB,Miami (FL),O,147
+104,SDG,Aaron Hayden,RB,Tennessee,O,146
+105,TAM,Jerry Wilson,DB,Southern,D,145
+106,NYJ,Melvin Hayes,T,Mississippi St.,O,144
+107,NYJ,Tyrone Davis,TE,Virginia,O,143
+108,NOR,Dameian Jeffries,DE,Alabama,D,142
+109,BUF,Ken Irvin,DB,Memphis,D,141
+110,DAL,Eric Bjornson,TE,Washington,O,140
+111,MIN,Chad May,QB,Kansas St.,O,139
+112,NWE,Dave Wohlabaugh,C,Syracuse,O,138
+113,BUF,Justin Armour,WR,Stanford,O,137
+114,IND,Ray McElroy,DB,Eastern Illinois,D,136
+115,STL,Lovell Pinkney,TE,Texas,O,135
+116,CHI,Jack Jackson,WR,Florida,O,134
+117,GNB,Jeff Miller,T,Mississippi,O,133
+118,OAK,Mike Morton,LB,North Carolina,D,132
+119,PHI,Dave Barr,QB,California,O,131
+120,PIT,Oliver Gibson,DT,Notre Dame,D,130
+121,DEN,Jamie Brown,T,Florida A&M,O,129
+122,MIA,Pete Mitchell,TE,Boston Col.,O,128
+123,JAX,Mike Thompson,DT,Wisconsin,D,127
+124,DEN,Ken Brown,LB,Virginia Tech,D,126
+125,PIT,Donta Jones,LB,Nebraska,D,125
+126,SEA,Jason Kyle,LB,Arizona St.,D,124
+127,SFO,Tim Hanshaw,G,BYU,O,123
+128,NYG,Rob Zatechka,G,Nebraska,O,122
+129,DAL,Alundis Brice,DB,Mississippi,D,121
+130,DAL,Linc Harden,LB,Oklahoma St.,D,120
+131,BUF,Tony Cline,TE,Stanford,O,119
+132,CAR,Frank Garcia,C,Washington,O,118
+133,NYG,Ben Talley,LB,Tennessee,D,117
+134,KAN,Steve Stenstrom,QB,Stanford,O,116
+135,CAR,Michael Senters,DB,Northwestern,D,115
+136,CLE,Tau Pupua,DT,Weber St.,D,114
+137,WAS,Jamie Asher,TE,Louisville,O,113
+138,OAK,Matt Dyson,LB,Michigan,D,112
+139,CIN,David Dunn,WR,Fresno St.,O,111
+140,STL,Mike Scurlock,DB,Arizona,D,110
+141,DET,Stephen Boyd,LB,Boston Col.,D,109
+142,NYJ,Carl Greenwood,DB,UCLA,D,108
+143,TAM,Clifton Abraham,DB,Florida St.,D,107
+144,BUF,John Holecek,LB,Illinois,D,106
+145,ATL,Roell Preston,WR,Mississippi,O,105
+146,DEN,Phil Yeboah-Kodie,LB,Penn St.,D,104
+147,CLE,Mike Miller,WR,Notre Dame,O,103
+148,NOR,William Strong,DB,North Carolina St.,D,102
+149,IND,Derek West,T,Colorado,O,101
+150,ARI,Cedric Davis,DB,Tennessee St.,D,100
+151,PIT,Lee Flowers,DB,Georgia Tech,D,99
+152,WAS,Rich Owens,DE,Lehigh,D,98
+153,NYG,Roderick Mullen,DB,Grambling St.,D,97
+154,OAK,Jeff Kysar,T,Arizona St.,O,96
+155,KAN,Mike Pelton,DT,Auburn,D,95
+156,DET,Kez McCorvey,WR,Florida St.,O,94
+157,MIN,James Stewart,RB,Miami (FL),O,93
+158,MIA,Norman Hand,DT,Mississippi,D,92
+159,HOU,Gary Walker,DT,Auburn,D,91
+160,GNB,Jay Barker,QB,Alabama,O,90
+161,PIT,Lance Brown,DB,Indiana,D,89
+162,SDG,'Omar Ellison,WR,Florida St.,O,88
+163,DET,Ronald Cherry,T,McNeese St.,O,87
+164,KAN,Jerrott Willard,LB,California,D,86
+165,ARI,Lance Scott,C,Utah,O,85
+166,DAL,Edward Hervey,WR,USC,O,84
+167,ARI,Tito Paul,DB,Ohio St.,D,83
+168,DAL,Dana Howard,LB,Illinois,D,82
+169,JAX,Ryan Christopherson,RB,Wyoming,O,81
+170,GNB,Travis Jervey,RB,The Citadel,O,80
+171,CAR,Andrew Peterson,T,Washington,O,79
+172,JAX,Marcus Price,T,LSU,O,78
+173,GNB,Charlie Simmons,WR,Georgia Tech,O,77
+174,HOU,Hicham El-Mashtoub,C,Arizona,O,76
+175,CIN,Ryan Grigson,T,Purdue,O,75
+176,WAS,Brian Thure,T,California,O,74
+177,SDG,Troy Sienkiewicz,G,New Mexico St.,O,73
+178,NYJ,Eddie Mason,LB,North Carolina,D,72
+179,TAM,Wardell Rouse,LB,Clemson,D,71
+180,SEA,Henry McMillian,DT,Florida,D,70
+181,ATL,Travis Hall,DT,BYU,D,69
+182,DEN,Fritz Fequiere,G,Iowa,O,68
+183,SDG,Brandon Harrison,WR,Howard Payne,O,67
+184,NOR,Lee DeRamus,WR,Wisconsin,O,66
+185,BUF,Shannon Clavelle,DE,Colorado,D,65
+186,DET,Kevin Hickman,TE,Navy,O,64
+187,IND,Brian Gelzheiser,LB,Penn St.,D,63
+188,CAR,Steve Strahan,DT,Baylor,D,62
+189,MIN,John Solomon,LB,Sam Houston St.,D,61
+190,OAK,Eli Herring,T,BYU,O,60
+191,CAR,Jerry Colquitt,QB,Tennessee,O,59
+192,DET,Cory Schlesinger,FB,Nebraska,O,58
+193,CHI,Kenny Gales,DB,Wisconsin,D,57
+194,MIA,Jeff Kopp,LB,USC,D,56
+195,NWE,Dino Philyaw,RB,Oregon,O,55
+196,DEN,Terrell Davis,RB,Georgia,O,54
+197,SDG,Craig Whelihan,QB,Pacific,O,53
+198,CHI,Carl Reeves,DE,North Carolina St.,D,52
+199,PIT,Barron Miles,DB,Nebraska,D,51
+200,SDG,Tony Berti,T,Colorado,O,50
+201,SFO,Antonio Armstrong,LB,Texas A&M,D,49
+202,KAN,Bryan Proby,DT,Arizona St.,D,48
+203,SEA,Eddie Goines,WR,North Carolina St.,O,47
+204,NYG,Jamal Duff,DE,San Diego St.,D,46
+205,ARI,Anthony Bridges,DB,North Texas,D,45
+206,NYG,Charles Way,RB,Virginia,O,44
+207,KAN,Tom Barndt,DT,Pittsburgh,D,43
+208,PHI,Fred McCrary,FB,Mississippi St.,O,42
+209,CAR,Chad Cota,DB,Oregon,D,41
+210,PHI,Kevin Bouie,RB,Mississippi St.,O,40
+211,HOU,C.J. Richardson,DB,Miami (FL),D,39
+212,ARI,Billy Williams,WR,Tennessee,O,38
+213,CIN,John Walsh,QB,BYU,O,37
+214,STL,Gerald McBurrows,DB,Kansas,D,36
+215,TAM,Steve Ingram,T,Maryland,O,35
+216,SEA,Keif Bryant,DE,Rutgers,D,34
+217,NYJ,Curtis Ceaser,WR,Grambling St.,O,33
+218,DEN,Steve Russ,LB,Air Force,D,32
+219,JAX,Curtis Marsh,WR,Utah,O,31
+220,STL,Herman O'Berry,DB,Oregon,D,30
+221,BUF,Tom Nutten,G,Western Michigan,O,29
+222,DEN,Byron Chamberlain,TE,Missouri,O,28
+223,IND,Jessie Cox,LB,Texas Southern,D,27
+224,ARI,Wesley Leasy,LB,Mississippi St.,D,26
+225,NYG,Bryne Diehl,P,Alabama,S,25
+226,WAS,Scott Turner,DB,Illinois,D,24
+227,TAM,Jeff Rodgers,DE,Texas A&M-Kingsville,D,23
+228,DET,Hessley Hempstead,G,Kansas,O,22
+229,CHI,Jamal Cox,LB,Georgia Tech,D,21
+230,GNB,Adam Timmerman,G,South Dakota St.,O,20
+231,CLE,A.C. Tellison,WR,Miami (FL),O,19
+232,MIN,Jose White,DT,Howard,D,18
+233,MIA,Corey Swinson,DT,Hampton,D,17
+234,NWE,Carlos Yancy,DB,Georgia,D,16
+235,PIT,Henry Bailey,WR,UNLV,O,15
+236,DAL,Oscar Sturgis,DE,North Carolina,D,14
+237,SDG,Mark Montreuil,DB,Concordia (QB),D,13
+238,SFO,Herbert Coleman,DE,,D,12
+239,STL,Bronzell Miller,DE,Utah,D,11
+240,STL,J.T. Thomas,WR,Arizona St.,O,10
+241,ARI,Chad Eaton,DT,Washington St.,D,9
+242,NOR,Travis Davis,DB,Notre Dame,D,8
+243,MIN,Jason Fisk,DT,Stanford,D,7
+244,BUF,Darick Holmes,RB,Portland St.,O,6
+245,ATL,John Burrough,DE,Wyoming,D,5
+246,MIA,Shannon Myers,WR,Lenoir-Rhyne,O,4
+247,PIT,Cole Ford,K,USC,S,3
+248,PHI,Howard Smothers,T,Bethune-Cookman,O,2
+249,CAR,Michael Reed,DB,Boston Col.,D,1

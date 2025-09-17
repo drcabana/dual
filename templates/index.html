@@ -7,24 +7,29 @@
 </head>
 <body>
     <h3>Borda ranking demo using NFL draft data</h3>
-    <p>Enter a year from 2000 to 2024.  
+    <p>Enter a year from 1980 to 2024.  
     Select a query and hit <em><strong>Run Query</em></strong>.</p>
+
     <form method="POST" action="{{ url_for('run_query') }}">
         <label for="year">Specify Year:</label>
+        <!--Dynamically inject the year to enable reuse of the user's
+        previous year selection at screen re-render time. -->
         <input type="number" id="year" name="year" 
-               min="2000" max="2024" 
+               min="1980" max="2024" 
                placeholder="year"
                value="{{year}}"
                required>
         <br><br>
         <label for="query">Select Query:</label>
+        <!--Dynamically generate the dropdown menu options to enable reuse of 
+            the user's previous menu selection at screen re-render time. -->
         <select name="query" id="query">
-            <option value=""></option>
-            <option value="college">Top 25 Colleges</option>
-            <option value="pfr_player_name">Top 25 Players</option>
-            <option value="position">Player Positions</option>
-            <option value="team">NFL Teams</option>
-            <option value="side">Offense/Defense/Special</option>
+            {% for option in query_options %}
+                <option value="{{ option.id }}"
+                    {% if query == option.id %}selected{% endif %}>
+                    {{ option.name }}
+                </option>
+            {% endfor %}
         </select>
         <br><br>
         <button type="submit">Run Query</button>
